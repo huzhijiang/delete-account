@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>账号注销与数据删除 | AI错题树</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Noto Sans', system-ui, -apple-system, sans-serif;
+            background: #f4f7fc;
+            color: #1a2c3e;
+            line-height: 1.7;
+            padding: 24px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(120deg, #0f3b3a 0%, #1e6b63 100%);
+            padding: 40px 32px;
+            color: white;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .header .date {
+            font-size: 0.8rem;
+            opacity: 0.75;
+        }
+        .content {
+            padding: 36px 36px 48px;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #0f3b3a;
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 60px;
+            font-size: 0.82rem;
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 32px;
+        }
+        .back-btn:hover { opacity: 0.85; }
+        h2 {
+            font-size: 1.1rem;
+            color: #0f3b3a;
+            font-weight: 700;
+            margin: 28px 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #d9e9e5;
+        }
+        p {
+            font-size: 0.88rem;
+            color: #2a4a56;
+            margin-bottom: 12px;
+        }
+        ul {
+            margin: 8px 0 16px 20px;
+        }
+        ul li {
+            font-size: 0.88rem;
+            color: #2a4a56;
+            margin-bottom: 6px;
+        }
+        .footer {
+            text-align: center;
+            padding: 24px;
+            border-top: 1px solid #e4edf0;
+            font-size: 0.75rem;
+            color: #6e8a92;
+        }
+        .footer a { color: #358077; text-decoration: none; }
+        @media (max-width: 600px) {
+            .content { padding: 24px 20px 36px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1 class="zh">🗑️ 账号注销与数据删除</h1>
+        <h1 class="en">🗑️ Account &amp; Data Deletion</h1>
+        <div class="date zh">更新日期：2026年11月28日</div>
+        <div class="date en">Last updated: November 28, 2026</div>
+    </div>
+
+    <div class="content">
+        <p class="zh"><a class="back-btn" href="index.html">← 返回首页</a></p>
+        <p class="en"><a class="back-btn" href="index.html">← Back to Home</a></p>
+
+        <h2 class="zh">1. 适用应用</h2>
+        <h2 class="en">1. Which App This Applies To</h2>
+        <p class="zh">本说明适用于「AI错题树」（Android / iOS），开发者为南京五脉生物科技有限公司。</p>
+        <p class="en">This page applies to the app "AI错题树" (Android / iOS), developed by Nanjing Wumai Biotechnology Co., Ltd.</p>
+
+        <h2 class="zh">2. 如何申请注销账号</h2>
+        <h2 class="en">2. How to Request Account Deletion</h2>
+        <p class="zh"><strong>方式一（推荐，实时生效）：在 App 内自助注销。</strong>打开「AI错题树」→ 点击首页右上角的头像按钮进入「个人中心」页面 → 滚动到页面底部点击「删除账号」→ 在确认框中再次确认。提交后我们会立即开始删除您账号下的云端数据，并解除第三方登录授权。</p>
+        <p class="en"><strong>Option 1 (recommended, effective immediately): delete your account in the app.</strong> Open "AI错题树" → tap the avatar button in the upper-right corner of the home screen to enter the "个人中心 / Profile" page → scroll to the bottom and tap "删除账号 / Delete Account" → confirm. As soon as you submit, we start deleting the cloud data stored under your account and revoke the third-party sign-in authorization.</p>
+        <p class="zh"><strong>方式二：发送邮件给我们。</strong>请发送邮件至 <a href="mailto:support@aimiaowu.com">support@aimiaowu.com</a>，邮件标题写明「申请注销账号」，并在正文中提供您用于登录本软件的第三方账号标识（Apple / 微软 / Google / 微信 的用户标识，或注册时使用的手机号与邮箱）。我们会在收到您的请求后 15 个工作日内完成核实与处理；若所提供的信息不足以定位您的账号，我们会先与您联系确认。</p>
+        <p class="en"><strong>Option 2: email us.</strong> Send an email to <a href="mailto:support@aimiaowu.com">support@aimiaowu.com</a> with the subject "Request account deletion" and include the third-party account identifier you use to sign in (your Apple / Microsoft / Google / WeChat identifier, or the phone number and email you registered with). We complete the verification and processing within 15 business days of receiving your request; if we cannot locate your account from the information provided, we will contact you first.</p>
+
+        <h2 class="zh">3. 注销后会删除哪些数据</h2>
+        <h2 class="en">3. What Is Deleted</h2>
+        <ul>
+            <li class="zh"><strong>云端错题正文与图片</strong>：您此前同步到云端的全部错题内容与配图</li>
+            <li class="zh"><strong>云端考试记录与考试回顾</strong></li>
+            <li class="zh"><strong>云端勋章数据</strong></li>
+            <li class="zh"><strong>错题的修改历史版本</strong></li>
+            <li class="zh"><strong>第三方登录授权</strong>：使用 Apple 或 Google 账号注册的，我们会同时在 Apple / Google 处撤销该授权；使用微软或微信账号注册的，其登录绑定将被解除</li>
+        </ul>
+        <ul>
+            <li class="en"><strong>Your mistake text and images stored in the cloud</strong>: everything you synced to the cloud</li>
+            <li class="en"><strong>Exam records and exam reviews stored in the cloud</strong></li>
+            <li class="en"><strong>Trophy data stored in the cloud</strong></li>
+            <li class="en"><strong>The revision history of your mistakes</strong></li>
+            <li class="en"><strong>Third-party sign-in authorization</strong>: if you signed up with an Apple or Google account, we also revoke that authorization on their side; Microsoft and WeChat sign-in links are removed</li>
+        </ul>
+
+        <h2 class="zh">4. 哪些数据会保留</h2>
+        <h2 class="en">4. What Is Kept</h2>
+        <ul>
+            <li class="zh"><strong>您设备上的本地数据</strong>（本机错题、本机图片、本机考试记录、本机勋章）：这些数据只保存在您的设备上，我们无法远程删除；卸载应用或在系统设置中清除应用数据即会消失。重新登录后，本机数据依然可用。</li>
+            <li class="zh"><strong>AI 配额</strong>：与账号关联的 AI 配额不随注销删除，重新登录后依然有效。</li>
+            <li class="zh"><strong>支付订单记录</strong>：为履行交易与财税义务而保留。</li>
+        </ul>
+        <ul>
+            <li class="en"><strong>Data on your device</strong> (mistakes, images, exam records and trophies stored locally): it lives only on your device and we cannot delete it remotely — uninstalling the app or clearing the app data in Settings removes it. After signing in again, your local data is still available.</li>
+            <li class="en"><strong>AI quota</strong>: the AI quota linked to your account is not removed by the deletion and remains available after you sign in again.</li>
+            <li class="en"><strong>Payment order records</strong>: retained to meet transaction and tax obligations.</li>
+        </ul>
+
+        <h2 class="zh">5. 删除时限与额外保留期</h2>
+        <h2 class="en">5. Timing and Any Additional Retention</h2>
+        <ul>
+            <li class="zh">App 内自助注销：<strong>提交即开始删除</strong>。数据库中的云端数据在提交请求的同一次处理中清除，图片文件也在同一过程中删除。</li>
+            <li class="zh">邮件申请：我们在收到您的请求后 15 个工作日内完成核实与处理。</li>
+            <li class="zh">若个别对象存储文件的删除失败，将由对象存储的生命周期规则在不超过 90 天内自动清除。</li>
+            <li class="zh">服务器运行日志中记录的账号标识，随日志轮转在不超过 90 天内清除。</li>
+        </ul>
+        <ul>
+            <li class="en">In-app deletion: <strong>deletion starts as soon as you submit</strong>. The cloud data in our database is removed during that same request, and the image files are removed in the same process.</li>
+            <li class="en">By email: we complete the verification and processing within 15 business days of receiving your request.</li>
+            <li class="en">If deletion of an individual stored file fails, it is automatically removed by the object storage lifecycle rule within no more than 90 days.</li>
+            <li class="en">The account identifiers recorded in our server logs are removed as the logs rotate, within no more than 90 days.</li>
+        </ul>
+
+        <h2 class="zh">6. 其他说明</h2>
+        <h2 class="en">6. Notes</h2>
+        <p class="zh">注销后不可恢复：上述云端数据删除后无法找回。注销不影响您在其他设备上已经产生的本地数据，也不会自动取消您已购买的付费服务；如需退款，请通过 <a href="mailto:support@aimiaowu.com">support@aimiaowu.com</a> 联系我们。</p>
+        <p class="en">Deletion cannot be undone: once the cloud data listed above is removed, it cannot be recovered. Deleting your account does not affect local data on your other devices, and does not automatically cancel any paid service you have purchased; for refunds please contact us at <a href="mailto:support@aimiaowu.com">support@aimiaowu.com</a>.</p>
+
+        <p class="zh" style="margin-top:28px;">相关文档：<a href="privacy.html">隐私政策</a> · <a href="tos.html">用户协议</a></p>
+        <p class="en" style="margin-top:28px;">Related documents: <a href="privacy.html">Privacy Policy</a> · <a href="tos.html">Terms of Service</a></p>
+    </div>
+
+    <div class="footer">
+        <div>© 2026 南京五脉生物科技有限公司</div>
+        <div style="margin-top:6px;">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">苏ICP备2025182642号-1</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>
